@@ -89,7 +89,6 @@ Version 1.6.0 was also flown in real GeoFS (its own physics and autopilot, drive
 
 - Courses are magnetic (chart) courses. The GeoFS flight plan list shows true tracks: if you copy a number from there, it will be off by the local variation (about 2° around Sri Lanka, 1° around London, up to 15° or more elsewhere).
 - The magnetic model (WMM2025) is valid until 2030.
-
 - Tested with winds up to about 40 kt, the most the GeoFS slider allows.
 - Sluggish heavy aircraft (such as the A380) take about 30 s to roll into the turn. This is deliberate, to keep bank safe.
 - Editing the flight plan while the hold is still armed (before the fix) can confuse the route distance: press EXIT HOLD and enter it again. Edits during the hold are fine, the exit finds the fix again.
